@@ -1,4 +1,5 @@
 # Atakapa-Morphological-Analyzer
+## This is an ongoing project. Files are subject to be updated as the project progresses.
 
 This project is an attempt to create a morphological analyzer for the Atakapa Language. 
 
